@@ -17,6 +17,7 @@ const envSchema = z.object({
   REDIS_PORT: z.coerce.number().default(6379),
 
   ELASTICSEARCH_URL: z.string().default("http://localhost:9200"),
+  ELASTICSEARCH_API_KEY: z.string().optional(),
   FRONTEND_URL: z.string().default("http://localhost:5173"),
 
   SESSION_SECRET: z.string().min(1),
