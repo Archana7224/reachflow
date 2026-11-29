@@ -50,7 +50,7 @@ import {
 } from "recharts";
 import "./App.css";
 
-const api = axios.create({ baseURL: "", withCredentials: true });
+const api = axios.create({ baseURL: import.meta.env.VITE_API_URL || "", withCredentials: true });
 
 type Page = "Overview" | "Compose" | "Scheduled" | "Sent";
 type Theme = "light" | "dark";
@@ -1648,6 +1648,8 @@ function EmailTable({
 }
 
 export default App;
+
+
 
 
 
